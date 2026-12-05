@@ -32,6 +32,8 @@ Simulation-based engineering projects in power systems, protection, drives and i
 | [mv-substation-protection-relay-simulator](https://github.com/iliasskjaja/mv-substation-protection-relay-simulator) | Python/Streamlit simulator for a 22 kV/400 V substation: IEC 60909 short-circuit currents, IEC 60255-151 overcurrent relays, CT duty and coordination curves. |
 | [induction-motor-digital-twin-and-fault-diagnosis](https://github.com/iliasskjaja/induction-motor-digital-twin-and-fault-diagnosis) | Digital twin of a 3-phase induction motor (dq model) with broken-rotor-bar and bearing fault diagnosis by stator current signature analysis. |
 | [solar-pv-and-power-factor-calculator](https://github.com/iliasskjaja/solar-pv-and-power-factor-calculator) | 3-phase power factor correction and off-grid solar PV/battery sizing tool (Python, Streamlit). |
+| [voice-assistant-substation](https://github.com/iliasskjaja/voice-assistant-substation) | Voice assistant (FR/EN) for a 60/22 kV substation: measurements, feeders, alarms and ANSI protections (50/51, 50N/51N, 27/59, 81, 49, 87B, 86), with a web dashboard. |
+| [industrial-motor-conveyor-drive-simulator](https://github.com/iliasskjaja/industrial-motor-conveyor-drive-simulator) | Streamlit SCADA/HMI of a 7.5 kW VFD-fed induction motor driving a conveyor: PID speed control, winding thermal model and latched ANSI protections (49, 50/51, 46/47). |
 
 ## Technical Skills
 
