@@ -17,12 +17,17 @@ protection devices.
 - **Industrial Automation**
 - **Embedded/IoT Systems**
 
+## Interactive tools
+
+Run in the browser, no install: [circuit breaker selectivity](https://iliasskjaja.github.io/tools/breaker-selectivity.html), [Petri net simulator](https://iliasskjaja.github.io/tools/petri-net.html) and [TT/TN/IT earthing calculator](https://iliasskjaja.github.io/tools/neutral-earthing.html). Portfolio: [iliasskjaja.github.io](https://iliasskjaja.github.io).
+
 ## Projects
 
 Simulation-based engineering projects in power systems, protection, drives and industrial automation.
 
 | Project | What it is |
 | --- | --- |
+| [newton-raphson-load-flow](https://github.com/iliasskjaja/newton-raphson-load-flow) | AC power flow solver written from scratch in NumPy with an analytic Jacobian, validated against pandapower on a 3-bus 20 kV case and 8 random meshed networks. |
 | [smart-grid-ai-fault-classification-and-localization](https://github.com/iliasskjaja/smart-grid-ai-fault-classification-and-localization) | Simulated 225 kV transmission-line fault classification and traveling-wave/wavelet localization across Verilog, C++17, IEC 61131-3 ST, MATLAB, Python and TypeScript. |
 | [iec61850-digital-substation-and-pmu-twin](https://github.com/iliasskjaja/iec61850-digital-substation-and-pmu-twin) | Simulated IEC 61850 digital substation bay and PMU twin: merging unit, GOOSE protection IED, bay PLC, SCL, synchrophasors and a web SCADA HMI. |
 | [ev-fast-charger-and-v2g-microgrid-ems](https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems) | Parametrised model and simulator of a 150 kW solar-assisted CCS2 DC fast-charging station with V2G, battery storage, energy management and OCPP 2.0.1. |
@@ -47,3 +52,32 @@ Simulation-based engineering projects in power systems, protection, drives and i
 ---
 
 ENSA Agadir · Agadir, Morocco · [GitHub](https://github.com/iliasskjaja)
+
+<!-- DASHBOARD:START -->
+### Dashboard
+
+Updated automatically every Monday from the GitHub API (last run: 2026-12-07).
+
+| Public projects | Stars | Commits (30 days) | Languages |
+| --- | --- | --- | --- |
+| 13 | 1 | 76 | 4 |
+
+![Languages](assets/languages.svg)
+
+| Repository | Language | Stars | Last push | Commits (30 d) |
+| --- | --- | --- | --- | --- |
+| [iliasskjaja.github.io](https://github.com/iliasskjaja/iliasskjaja.github.io) | HTML | 0 | 2026-12-07 | 10 |
+| [newton-raphson-load-flow](https://github.com/iliasskjaja/newton-raphson-load-flow) | Python | 0 | 2026-12-07 | 1 |
+| [solar-pv-and-power-factor-calculator](https://github.com/iliasskjaja/solar-pv-and-power-factor-calculator) | Python | 1 | 2026-12-05 | 5 |
+| [industrial-motor-conveyor-drive-simulator](https://github.com/iliasskjaja/industrial-motor-conveyor-drive-simulator) | Python | 0 | 2026-12-05 | 6 |
+| [voice-assistant-substation](https://github.com/iliasskjaja/voice-assistant-substation) | Python | 0 | 2026-12-05 | 3 |
+| [ev-fast-charger-and-v2g-microgrid-ems](https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems) | Python | 0 | 2026-12-05 | 6 |
+| [industrial-modbus-gateway-and-predictive-maintenance](https://github.com/iliasskjaja/industrial-modbus-gateway-and-predictive-maintenance) | Python | 0 | 2026-12-05 | 6 |
+| [fpga-svpwm-inverter-matlab-simulation](https://github.com/iliasskjaja/fpga-svpwm-inverter-matlab-simulation) | Verilog | 0 | 2026-12-05 | 6 |
+| [plc-desalination-ro-plant-automation](https://github.com/iliasskjaja/plc-desalination-ro-plant-automation) | Smalltalk | 0 | 2026-12-05 | 8 |
+| [mv-substation-protection-relay-simulator](https://github.com/iliasskjaja/mv-substation-protection-relay-simulator) | Python | 0 | 2026-12-05 | 9 |
+| [iec61850-digital-substation-and-pmu-twin](https://github.com/iliasskjaja/iec61850-digital-substation-and-pmu-twin) | Python | 0 | 2026-12-05 | 5 |
+| [induction-motor-digital-twin-and-fault-diagnosis](https://github.com/iliasskjaja/induction-motor-digital-twin-and-fault-diagnosis) | HTML | 0 | 2026-12-05 | 4 |
+| [smart-grid-ai-fault-classification-and-localization](https://github.com/iliasskjaja/smart-grid-ai-fault-classification-and-localization) | Python | 0 | 2026-12-05 | 7 |
+
+<!-- DASHBOARD:END -->

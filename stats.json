@@ -1,0 +1,131 @@
+{
+  "generated": "2026-12-07",
+  "repos": 13,
+  "stars": 1,
+  "commits_30d": 76,
+  "languages": {
+    "Python": 9,
+    "HTML": 2,
+    "Verilog": 1,
+    "Smalltalk": 1
+  },
+  "projects": [
+    {
+      "name": "iliasskjaja.github.io",
+      "url": "https://github.com/iliasskjaja/iliasskjaja.github.io",
+      "description": "Personal portfolio of Iliass Kjaja, electrical engineering and automation student at ENSA Agadir.",
+      "language": "HTML",
+      "stars": 0,
+      "pushed": "2026-12-07",
+      "commits_30d": 10
+    },
+    {
+      "name": "newton-raphson-load-flow",
+      "url": "https://github.com/iliasskjaja/newton-raphson-load-flow",
+      "description": "Newton-Raphson AC load flow solver written from scratch in Python, validated against pandapower",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-07",
+      "commits_30d": 1
+    },
+    {
+      "name": "solar-pv-and-power-factor-calculator",
+      "url": "https://github.com/iliasskjaja/solar-pv-and-power-factor-calculator",
+      "description": "3-phase power factor correction and off-grid solar PV/battery sizing tool",
+      "language": "Python",
+      "stars": 1,
+      "pushed": "2026-12-05",
+      "commits_30d": 5
+    },
+    {
+      "name": "industrial-motor-conveyor-drive-simulator",
+      "url": "https://github.com/iliasskjaja/industrial-motor-conveyor-drive-simulator",
+      "description": "Streamlit SCADA/HMI simulator of a 7.5 kW VFD-fed induction motor driving a conveyor: PID speed control, thermal model, latched ANSI protections (49, 50/51, 46/47).",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 6
+    },
+    {
+      "name": "voice-assistant-substation",
+      "url": "https://github.com/iliasskjaja/voice-assistant-substation",
+      "description": "Assistant vocal Python pour poste \u00e9lectrique 60/22 kV : mesures, d\u00e9parts, alarmes et protections ANSI (50/51, 51N, 87B), FR/EN",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 3
+    },
+    {
+      "name": "ev-fast-charger-and-v2g-microgrid-ems",
+      "url": "https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems",
+      "description": "Parametrised model and simulator of a 150 kW solar-assisted CCS2 DC fast-charging station with V2G, battery storage, energy management and OCPP 2.0.1.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 6
+    },
+    {
+      "name": "industrial-modbus-gateway-and-predictive-maintenance",
+      "url": "https://github.com/iliasskjaja/industrial-modbus-gateway-and-predictive-maintenance",
+      "description": "ESP32-S3 Modbus RTU/TCP and MQTT gateway for condition monitoring of rotating machinery, with ISO 10816-3 vibration metrics and a Streamlit dashboard.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 6
+    },
+    {
+      "name": "fpga-svpwm-inverter-matlab-simulation",
+      "url": "https://github.com/iliasskjaja/fpga-svpwm-inverter-matlab-simulation",
+      "description": "Three-phase SVPWM inverter and PMSM field-oriented control: MATLAB/Octave models plus synthesizable Verilog modulator with dead-time and trip logic, self-checking testbench.",
+      "language": "Verilog",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 6
+    },
+    {
+      "name": "plc-desalination-ro-plant-automation",
+      "url": "https://github.com/iliasskjaja/plc-desalination-ro-plant-automation",
+      "description": "IEC 61131-3 Structured Text control package for a seawater reverse-osmosis plant's pumping and dosing skid, targeting CODESYS, TIA Portal and OpenPLC.",
+      "language": "Smalltalk",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 8
+    },
+    {
+      "name": "mv-substation-protection-relay-simulator",
+      "url": "https://github.com/iliasskjaja/mv-substation-protection-relay-simulator",
+      "description": "Python/Streamlit simulator for a 22 kV/400 V substation: IEC 60909 short-circuit currents, IEC 60255-151 overcurrent relays, CT duty and coordination curves.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 9
+    },
+    {
+      "name": "iec61850-digital-substation-and-pmu-twin",
+      "url": "https://github.com/iliasskjaja/iec61850-digital-substation-and-pmu-twin",
+      "description": "Simulated IEC 61850 digital substation bay and PMU twin: merging unit, GOOSE protection IED, bay PLC, SCL, synchrophasors and a web SCADA HMI.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 5
+    },
+    {
+      "name": "induction-motor-digital-twin-and-fault-diagnosis",
+      "url": "https://github.com/iliasskjaja/induction-motor-digital-twin-and-fault-diagnosis",
+      "description": "Digital twin of a 3-phase induction motor (dq model) with broken-rotor-bar and bearing fault diagnosis by stator current signature analysis.",
+      "language": "HTML",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 4
+    },
+    {
+      "name": "smart-grid-ai-fault-classification-and-localization",
+      "url": "https://github.com/iliasskjaja/smart-grid-ai-fault-classification-and-localization",
+      "description": "Simulated 225 kV transmission-line fault classification and traveling-wave/wavelet localization across Verilog, C++17, IEC 61131-3 ST, MATLAB, Python and TypeScript.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "commits_30d": 7
+    }
+  ]
+}
