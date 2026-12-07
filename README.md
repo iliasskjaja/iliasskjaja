@@ -21,7 +21,7 @@ protection devices.
 
 ## Interactive tools
 
-Run in the browser, no install: [circuit breaker selectivity](https://iliasskjaja.github.io/tools/breaker-selectivity.html), [Petri net simulator](https://iliasskjaja.github.io/tools/petri-net.html) and [TT/TN/IT earthing calculator](https://iliasskjaja.github.io/tools/neutral-earthing.html). Portfolio: [iliasskjaja.github.io](https://iliasskjaja.github.io).
+Run in the browser, no install: [circuit breaker selectivity](https://iliasskjaja.github.io/tools/breaker-selectivity.html), [Petri net simulator](https://iliasskjaja.github.io/tools/petri-net.html) and [TT/TN/IT earthing calculator](https://iliasskjaja.github.io/tools/neutral-earthing.html) and a [Newton-Raphson load flow with generator Q limits](https://iliasskjaja.github.io/newton-raphson-load-flow/). Portfolio: [iliasskjaja.github.io](https://iliasskjaja.github.io).
 
 ## Projects
 
@@ -29,7 +29,7 @@ Simulation-based engineering projects in power systems, protection, drives and i
 
 | Project | What it is |
 | --- | --- |
-| [newton-raphson-load-flow](https://github.com/iliasskjaja/newton-raphson-load-flow) | AC power flow solver written from scratch in NumPy with an analytic Jacobian, validated against pandapower on a 3-bus 20 kV case and 8 random meshed networks. |
+| [newton-raphson-load-flow](https://github.com/iliasskjaja/newton-raphson-load-flow) | AC power flow solver written from scratch in NumPy with an analytic Jacobian and generator Q limits (PV to PQ switching), validated against pandapower. [Live demo](https://iliasskjaja.github.io/newton-raphson-load-flow/). |
 | [smart-grid-ai-fault-classification-and-localization](https://github.com/iliasskjaja/smart-grid-ai-fault-classification-and-localization) | Simulated 225 kV transmission-line fault classification and traveling-wave/wavelet localization across Verilog, C++17, IEC 61131-3 ST, MATLAB, Python and TypeScript. |
 | [iec61850-digital-substation-and-pmu-twin](https://github.com/iliasskjaja/iec61850-digital-substation-and-pmu-twin) | Simulated IEC 61850 digital substation bay and PMU twin: merging unit, GOOSE protection IED, bay PLC, SCL, synchrophasors and a web SCADA HMI. |
 | [ev-fast-charger-and-v2g-microgrid-ems](https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems) | Parametrised model and simulator of a 150 kW solar-assisted CCS2 DC fast-charging station with V2G, battery storage, energy management and OCPP 2.0.1. |
