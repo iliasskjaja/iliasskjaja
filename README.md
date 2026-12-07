@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="Iliass Kjaja, Electrical Engineering and Automation" width="100%"></p>
+
 # Iliass Kjaja
 
 **Electrical Engineering Student** · ENSA Agadir, Morocco
