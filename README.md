@@ -58,18 +58,19 @@ ENSA Agadir · Agadir, Morocco · [GitHub](https://github.com/iliasskjaja)
 <!-- DASHBOARD:START -->
 ### Dashboard
 
-Updated automatically every Monday from the GitHub API (last run: 2026-12-07).
+Updated automatically every Monday from the GitHub API (last run: 2026-12-14).
 
 | Public projects | Stars | Commits (30 days) | Languages |
 | --- | --- | --- | --- |
-| 13 | 1 | 76 | 4 |
+| 14 | 1 | 115 | 4 |
 
 ![Languages](assets/languages.svg)
 
 | Repository | Language | Stars | Last push | Commits (30 d) |
 | --- | --- | --- | --- | --- |
-| [iliasskjaja.github.io](https://github.com/iliasskjaja/iliasskjaja.github.io) | HTML | 0 | 2026-12-07 | 10 |
-| [newton-raphson-load-flow](https://github.com/iliasskjaja/newton-raphson-load-flow) | Python | 0 | 2026-12-07 | 1 |
+| [newton-raphson-load-flow](https://github.com/iliasskjaja/newton-raphson-load-flow) | Python | 0 | 2026-12-13 | 33 |
+| [iliasskjaja.github.io](https://github.com/iliasskjaja/iliasskjaja.github.io) | HTML | 0 | 2026-12-12 | 14 |
+| [power-system-state-estimation](https://github.com/iliasskjaja/power-system-state-estimation) | Python | 0 | 2026-12-12 | 3 |
 | [solar-pv-and-power-factor-calculator](https://github.com/iliasskjaja/solar-pv-and-power-factor-calculator) | Python | 1 | 2026-12-05 | 5 |
 | [industrial-motor-conveyor-drive-simulator](https://github.com/iliasskjaja/industrial-motor-conveyor-drive-simulator) | Python | 0 | 2026-12-05 | 6 |
 | [voice-assistant-substation](https://github.com/iliasskjaja/voice-assistant-substation) | Python | 0 | 2026-12-05 | 3 |

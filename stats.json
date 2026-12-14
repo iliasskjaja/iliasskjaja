@@ -1,32 +1,41 @@
 {
-  "generated": "2026-12-07",
-  "repos": 13,
+  "generated": "2026-12-14",
+  "repos": 14,
   "stars": 1,
-  "commits_30d": 76,
+  "commits_30d": 115,
   "languages": {
-    "Python": 9,
+    "Python": 10,
     "HTML": 2,
     "Verilog": 1,
     "Smalltalk": 1
   },
   "projects": [
     {
+      "name": "newton-raphson-load-flow",
+      "url": "https://github.com/iliasskjaja/newton-raphson-load-flow",
+      "description": "AC load flow studio: Newton-Raphson, fast decoupled and Gauss-Seidel, N-1, PV curve, step-by-step view, IEEE 14/30. Python + browser app.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-13",
+      "commits_30d": 33
+    },
+    {
       "name": "iliasskjaja.github.io",
       "url": "https://github.com/iliasskjaja/iliasskjaja.github.io",
       "description": "Personal portfolio of Iliass Kjaja, electrical engineering and automation student at ENSA Agadir.",
       "language": "HTML",
       "stars": 0,
-      "pushed": "2026-12-07",
-      "commits_30d": 10
+      "pushed": "2026-12-12",
+      "commits_30d": 14
     },
     {
-      "name": "newton-raphson-load-flow",
-      "url": "https://github.com/iliasskjaja/newton-raphson-load-flow",
-      "description": "Newton-Raphson AC load flow solver written from scratch in Python, validated against pandapower",
+      "name": "power-system-state-estimation",
+      "url": "https://github.com/iliasskjaja/power-system-state-estimation",
+      "description": "Estimation d etat WLS (moindres carres ponderes) sur le reseau IEEE 14 bus : load flow de reference, mesures SCADA synthetiques bruitees, test d observabilite, demo interactive.",
       "language": "Python",
       "stars": 0,
-      "pushed": "2026-12-07",
-      "commits_30d": 1
+      "pushed": "2026-12-12",
+      "commits_30d": 3
     },
     {
       "name": "solar-pv-and-power-factor-calculator",
