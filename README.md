@@ -58,16 +58,17 @@ ENSA Agadir · Agadir, Morocco · [GitHub](https://github.com/iliasskjaja)
 <!-- DASHBOARD:START -->
 ### Dashboard
 
-Updated automatically every Monday from the GitHub API (last run: 2026-12-14).
+Updated automatically every Monday from the GitHub API (last run: 2026-12-21).
 
 | Public projects | Stars | Commits (30 days) | Languages |
 | --- | --- | --- | --- |
-| 14 | 1 | 115 | 4 |
+| 15 | 1 | 119 | 4 |
 
 ![Languages](assets/languages.svg)
 
 | Repository | Language | Stars | Last push | Commits (30 d) |
 | --- | --- | --- | --- | --- |
+| [titan-drive-x1](https://github.com/iliasskjaja/titan-drive-x1) | HTML | 0 | 2026-12-19 | 4 |
 | [newton-raphson-load-flow](https://github.com/iliasskjaja/newton-raphson-load-flow) | Python | 0 | 2026-12-13 | 33 |
 | [iliasskjaja.github.io](https://github.com/iliasskjaja/iliasskjaja.github.io) | HTML | 0 | 2026-12-12 | 14 |
 | [power-system-state-estimation](https://github.com/iliasskjaja/power-system-state-estimation) | Python | 0 | 2026-12-12 | 3 |

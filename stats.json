@@ -1,15 +1,24 @@
 {
-  "generated": "2026-12-14",
-  "repos": 14,
+  "generated": "2026-12-21",
+  "repos": 15,
   "stars": 1,
-  "commits_30d": 115,
+  "commits_30d": 119,
   "languages": {
     "Python": 10,
-    "HTML": 2,
+    "HTML": 3,
     "Verilog": 1,
     "Smalltalk": 1
   },
   "projects": [
+    {
+      "name": "titan-drive-x1",
+      "url": "https://github.com/iliasskjaja/titan-drive-x1",
+      "description": "24 V / 120 W DC motor drive: cascade control, CAN telemetry, digital twin, fault diagnosis and a live supervision dashboard",
+      "language": "HTML",
+      "stars": 0,
+      "pushed": "2026-12-19",
+      "commits_30d": 4
+    },
     {
       "name": "newton-raphson-load-flow",
       "url": "https://github.com/iliasskjaja/newton-raphson-load-flow",
